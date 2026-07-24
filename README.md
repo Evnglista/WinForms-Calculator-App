@@ -1,0 +1,1 @@
+A simple Windows Forms calculator built with C#. It supports addition, subtraction, multiplication, and division while showcasing object-oriented programming, event handling, expression parsing, and user interface development in Visual Studio.
